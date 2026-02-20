@@ -7,10 +7,10 @@
 	</PropertyGroup>
 
 		<ItemGroup>
-		<PackageReference Include="Luma.Core.ApplicationServices" Version="9.10.0" />
-		<PackageReference Include="Luma.Core.Domain" Version="9.10.0" />
-		<PackageReference Include="Luma.Core.RequestResponse" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+		<PackageReference Include="Luma.Core.ApplicationServices" Version="9.11.0" />
+		<PackageReference Include="Luma.Core.Domain" Version="9.11.0" />
+		<PackageReference Include="Luma.Core.RequestResponse" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.11.0" />
 			
 	</ItemGroup>
 	
@@ -33,12 +33,6 @@
 		<Using Include="Luma.Core.Domain.Exceptions" />
 		<Using Include="Luma.Core.Domain.Toolkits.ValueObjects" />
 		<Using Include="LumaTemplate.Core.Resources" />
-	</ItemGroup>
-
-
-
-	<ItemGroup>
-	  <Folder Include="Users\Events\UserMobileNumberChanged\" />
 	</ItemGroup>
 
 </Project>

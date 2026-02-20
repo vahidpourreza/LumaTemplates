@@ -9,9 +9,9 @@
 
 
 	<ItemGroup>
-		<PackageReference Include="Luma.Core.RequestResponse" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.Translations.Abstractions" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+		<PackageReference Include="Luma.Core.RequestResponse" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.Translations.Abstractions" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.11.0" />
 	</ItemGroup>
 
 

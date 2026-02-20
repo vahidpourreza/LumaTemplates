@@ -8,8 +8,8 @@
 	
 	
 	<ItemGroup>
-		<PackageReference Include="Luma.Infra.Data.Sql.Queries" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+		<PackageReference Include="Luma.Infra.Data.Sql.Queries" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.11.0" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -25,7 +25,15 @@
 		<Using Include="Luma.Utilities" />
 		<Using Include="Luma.Core.RequestResponse.Queries" />
 		<Using Include="LumaTemplate.Infra.Data.Sql.Queries.Common" />
-		<Using Include="LumaTemplate.Infra.Data.Sql.Queries.Common.Entities" />
+		<!--<Using Include="LumaTemplate.Infra.Data.Sql.Queries.Common.Entities" />-->
+	</ItemGroup>
+
+
+
+
+
+	<ItemGroup>
+	  <Folder Include="Common\Entities\" />
 	</ItemGroup>
 
 

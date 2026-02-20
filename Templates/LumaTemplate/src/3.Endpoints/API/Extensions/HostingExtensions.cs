@@ -27,7 +27,6 @@ public static class HostingExtensions
 
         #region Authentication_Authorization
         builder.Services.AddLumaApiAuthentication(configuration, "ApiAuthentication");
-        builder.Services.AddLumaApiAuthorization(configuration, "ApiAuthorization");
         #endregion
 
         #region DbContext
@@ -60,12 +59,12 @@ public static class HostingExtensions
 
         #region ChangeData
 
-        builder.Services.AddLumaChangeDatalogDalSql(c =>
+        builder.Services.AddLumaChangeDataLogDalSql(c =>
         {
             c.ConnectionString = configuration.GetConnectionString("CommandDb_ConnectionString");
         });
 
-        builder.Services.AddLumaHamsterChangeDatalog(c =>
+        builder.Services.AddLumaHamsterChangeDataLog(c =>
         {
             c.BusinessIdFieldName = "BusinessId";
         });
@@ -104,8 +103,7 @@ public static class HostingExtensions
 
         #region Receive Events/Commands
 
-        //  app.Services.ReceiveEventFromRabbitMqMessageBus(new KeyValuePair<string, string>("LumaTemplate", "UserMobileChanged"));
-        //  app.Services.ReceiveCommandFromRabbitMqMessageBus("PersonCommand");
+        //  app.Services.ReceiveEventFromRabbitMqMessageBus(new KeyValuePair<string, string>("LumaTemplate", "xxxxx"));
 
         #endregion
 

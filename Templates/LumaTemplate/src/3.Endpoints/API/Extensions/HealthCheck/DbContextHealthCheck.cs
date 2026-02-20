@@ -1,7 +1,4 @@
-﻿using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Diagnostics.HealthChecks;
-using LumaTemplate.Infra.Data.Sql.Commands.Common;
-using LumaTemplate.Infra.Data.Sql.Queries.Common;
+﻿using Microsoft.Extensions.Diagnostics.HealthChecks;
 
 namespace LumaTemplate.Endpoints.API.Extensions.HealthCheck;
 

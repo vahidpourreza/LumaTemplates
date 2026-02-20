@@ -8,30 +8,30 @@
 
 	
 	<ItemGroup>
-		<PackageReference Include="Luma.EndPoints.Web" Version="9.10.0" />
-		<PackageReference Include="Luma.Core.Domain.Toolkits" Version="9.10.0" />
+		<PackageReference Include="Luma.EndPoints.Web" Version="9.11.0" />
+		<PackageReference Include="Luma.Core.Domain.Toolkits" Version="9.11.0" />
 
-		<PackageReference Include="Luma.Utilities.Auth.ApiAuthorization" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities.Auth.ApiAuthentication" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities.OpenTelemetryRegistration" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities.ScalarRegistration" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities.SerilogRegistration" Version="9.10.0" />
-		<PackageReference Include="Luma.Utilities.SoftwarePartDetector" Version="9.10.0" />
+		<PackageReference Include="Luma.Utilities.Auth.ApiAuthorization" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities.Auth.ApiAuthentication" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities.OpenTelemetryRegistration" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities.ScalarRegistration" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities.SerilogRegistration" Version="9.11.0" />
+		<PackageReference Include="Luma.Utilities.SoftwarePartDetector" Version="9.11.0" />
 
 
-		<PackageReference Include="Luma.Extensions.Caching.Distributed.Sql" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.ChangeDataLog.Hamster" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.ChangeDataLog.Sql" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.Events.PollingPublisher" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.Events.PollingPublisher.Dal.Dapper" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.MessageBus.MessageInbox" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.MessageBus.MessageInbox.Dal.Dapper" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.MessageBus.RabbitMQ" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.ObjectMappers.AutoMapper" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.Serializers.NewtonSoft" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.Translations.Parrot" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.UsersManagement" Version="9.10.0" />
-		<PackageReference Include="Luma.Extensions.DependencyInjection" Version="9.10.0" />
+		<PackageReference Include="Luma.Extensions.Caching.Distributed.Sql" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.ChangeDataLog.Hamster" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.ChangeDataLog.Sql" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.Events.PollingPublisher" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.Events.PollingPublisher.Dal.Dapper" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.MessageBus.MessageInbox" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.MessageBus.MessageInbox.Dal.Dapper" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.MessageBus.RabbitMQ" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.ObjectMappers.AutoMapper" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.Serializers.NewtonSoft" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.Translations.Parrot" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.UsersManagement" Version="9.11.0" />
+		<PackageReference Include="Luma.Extensions.DependencyInjection" Version="9.11.0" />
 		
 		<PackageReference Include="Steeltoe.Discovery.Eureka" Version="3.2.8" />
 		
@@ -74,7 +74,6 @@
 		<Using Include="Asp.Versioning" />
 		<Using Include="Microsoft.AspNetCore.Mvc" />
 		<Using Include="Microsoft.AspNetCore.Authorization" />
-		<Using Include="Luma.Utilities.Auth.ApiAuthorization.Attributes" />
 		<Using Include="Luma.Core.RequestResponse.Queries" />
 		<Using Include="Luma.Extensions.DependencyInjection;" />
 		<Using Include="Luma.Utilities.SerilogRegistration.Extensions" />

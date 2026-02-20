@@ -9,7 +9,7 @@
 
 
 	<ItemGroup>
-		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.11.0" />
 	</ItemGroup>
 
 	<ItemGroup>
