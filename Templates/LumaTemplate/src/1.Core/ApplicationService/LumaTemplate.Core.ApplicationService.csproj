@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+		<ItemGroup>
+		<PackageReference Include="Luma.Core.ApplicationServices" Version="9.10.0" />
+		<PackageReference Include="Luma.Core.Domain" Version="9.10.0" />
+		<PackageReference Include="Luma.Core.RequestResponse" Version="9.10.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+			
+	</ItemGroup>
+	
+
+
+	<ItemGroup>
+		<ProjectReference Include="..\Contracts\LumaTemplate.Core.Contracts.csproj" />
+		<ProjectReference Include="..\DomainServices\LumaTemplate.Core.DomainServices.csproj" />
+		<ProjectReference Include="..\Domain\LumaTemplate.Core.Domain.csproj" />
+		<ProjectReference Include="..\RequestResponse\LumaTemplate.Core.RequestResponse.csproj" />
+		<ProjectReference Include="..\Contracts\LumaTemplate.Core.Contracts.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Using Include="Luma.Core.ApplicationServices.Commands" />
+		<Using Include="Luma.Core.ApplicationServices.Queries" />
+		<Using Include="Luma.Core.RequestResponse.Queries" />
+		<Using Include="Luma.Core.RequestResponse.Commands" />
+		<Using Include="Luma.Utilities" />
+		<Using Include="Luma.Core.Domain.Exceptions" />
+		<Using Include="Luma.Core.Domain.Toolkits.ValueObjects" />
+		<Using Include="LumaTemplate.Core.Resources" />
+	</ItemGroup>
+
+
+
+	<ItemGroup>
+	  <Folder Include="Users\Events\UserMobileNumberChanged\" />
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,102 @@
+﻿{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "Luma",
+    "classifications": [ "Luma", "DDD", "Web API", "API", "Solution" ],
+    "identity": "Luma.Default.SolutionTemplate.CSharp",
+    "name": "Luma Blank Solution",
+    "shortName": "lumasln",
+    "sourceName": "LumaTemplate",
+    "preferNameDirectory": true,
+    "tags": {
+        "language": "C#",
+        "type": "solution"
+    },
+    "symbols": {
+        "namespace": {
+            "type": "parameter",
+            "replaces": "LumaTemplate",
+            "FileRename": "LumaTemplate",
+            "defaultValue": "LumaTemplate",
+            "description": "Root namespace and default application name. Example: If you enter 'MyApp', the root namespace will be 'MyApp'."
+        },
+        "dbContextName": {
+            "type": "parameter",
+            "replaces": "DbContextName",
+            "FileRename": "DbContextName",
+            "defaultValue": "DbContextName",
+            "description": "Base name for DbContexts. Example: If you enter 'User', the contexts will be 'UserCommandDbContext' and 'UserQueryDbContext'."
+        },
+        "projectDbConnection": {
+            "type": "parameter",
+            "replaces": "ProjectDbConnection",
+            "defaultValue": "Server=localhost,1434;Database=LumaTemplateDb;User Id=sa;Password=Luma@Containers;TrustServerCertificate=True;MultipleActiveResultSets=true;",
+            "description": "Connection string for the main project database. Example: Server=localhost,1434;Database=MyAppDb;User Id=sa;Password=12345;"
+        },
+        "cacheDbConnection": {
+            "type": "parameter",
+            "replaces": "CacheDbConnection",
+            "defaultValue": "Server=localhost,1434;Database=LumaCacheDb;User Id=sa;Password=Luma@Containers;TrustServerCertificate=True;MultipleActiveResultSets=true;",
+            "description": "Connection string for the cache database. Example: Server=localhost,1434;Database=MyAppCacheDb;User Id=sa;Password=12345;"
+        },
+        "rabbitExchange": {
+            "type": "parameter",
+            "replaces": "RabbitExchangeName",
+            "defaultValue": "LumaExchange",
+            "description": "RabbitMQ exchange name. Example: MyAppExchange"
+        },
+        "scalarTitle": {
+            "type": "parameter",
+            "replaces": "ScalarTitle",
+            "defaultValue": "LumaTemplate Scalar",
+            "description": "Title for the Scalar UI. Example: MyApp API Documentation"
+        },
+        "scalarEndpoint": {
+            "type": "parameter",
+            "replaces": "ScalarEndpointPrefix",
+            "defaultValue": "/",
+            "description": "Base URL path prefix for Scalar UI endpoints. Example: /docs"
+        },
+        "authUrl": {
+            "type": "parameter",
+            "replaces": "AuthServerUrl",
+            "defaultValue": "https://localhost:5001",
+            "description": "Base URL for the authentication server. Example: https://auth.myapp.com"
+        },
+        "accessHubUrl": {
+            "type": "parameter",
+            "replaces": "AccessHubUrl",
+            "defaultValue": "https://localhost:7014",
+            "description": "Base URL for the AccessHub service. Example: https://hub.myapp.com"
+        },
+        "httpPort": {
+            "type": "parameter",
+            "replaces": "httpPort",
+            "defaultValue": "5198",
+            "description": "Port number for HTTP traffic. Example: 5000"
+        },
+        "httpsPort": {
+            "type": "parameter",
+            "replaces": "httpsPort",
+            "defaultValue": "7202",
+            "description": "Port number for HTTPS traffic. Example: 5001"
+        },
+        "environment": {
+            "type": "parameter",
+            "replaces": "EnvironmentValue",
+            "defaultValue": "Development",
+            "description": "ASP.NET Core environment name. Example: Development, Staging, or Production"
+        },
+        "httpProfileName": {
+            "type": "parameter",
+            "replaces": "HttpProfileName",
+            "defaultValue": "http",
+            "description": "Launch profile name for HTTP. Example: http"
+        },
+        "httpsProfileName": {
+            "type": "parameter",
+            "replaces": "HttpsProfileName",
+            "defaultValue": "https",
+            "description": "Launch profile name for HTTPS. Example: https"
+        }
+    }
+}

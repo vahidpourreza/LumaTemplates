@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+
+
+	<ItemGroup>
+		<PackageReference Include="Luma.Core.RequestResponse" Version="9.10.0" />
+		<PackageReference Include="Luma.Extensions.Translations.Abstractions" Version="9.10.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+		<ProjectReference Include="..\Resources\LumaTemplate.Core.Resources.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Using Include="Luma.Core.RequestResponse.Commands" />
+		<Using Include="Luma.Core.RequestResponse.Endpoints" />
+		<Using Include="Luma.Core.RequestResponse.Queries" />
+		<Using Include="LumaTemplate.Core.Resources" />
+	</ItemGroup>
+
+
+
+
+
+</Project>

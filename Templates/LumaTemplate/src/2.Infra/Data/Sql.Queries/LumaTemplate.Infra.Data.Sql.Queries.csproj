@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+	
+	
+	<ItemGroup>
+		<PackageReference Include="Luma.Infra.Data.Sql.Queries" Version="9.10.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\1.Core\Contracts\LumaTemplate.Core.Contracts.csproj" />
+	</ItemGroup>
+
+
+
+
+
+	<ItemGroup>
+		<Using Include="Luma.Infra.Data.Sql.Queries" />
+		<Using Include="Luma.Utilities" />
+		<Using Include="Luma.Core.RequestResponse.Queries" />
+		<Using Include="LumaTemplate.Infra.Data.Sql.Queries.Common" />
+		<Using Include="LumaTemplate.Infra.Data.Sql.Queries.Common.Entities" />
+	</ItemGroup>
+
+
+
+
+</Project>
+
+

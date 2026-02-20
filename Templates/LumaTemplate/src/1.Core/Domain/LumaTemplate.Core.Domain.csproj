@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+
+
+	<ItemGroup>
+		<PackageReference Include="Luma.Core.Domain" Version="9.10.0" />
+		<PackageReference Include="Luma.Core.Domain.Toolkits" Version="9.10.0" />
+		<PackageReference Include="Luma.Utilities" Version="9.10.0" />
+	</ItemGroup>
+
+
+
+	<ItemGroup>
+		<ProjectReference Include="..\Resources\LumaTemplate.Core.Resources.csproj" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+		<Using Include="Luma.Core.Domain.Entities" />
+		<Using Include="Luma.Core.Domain.Exceptions" />
+		<Using Include="Luma.Core.Domain.Toolkits.ValueObjects" />
+		<Using Include="Luma.Core.Domain.Events" />
+		<Using Include="Luma.Core.Domain.ValueObjects" />
+		<Using Include="LumaTemplate.Core.Resources" />
+	</ItemGroup>	
+	
+	
+</Project>
